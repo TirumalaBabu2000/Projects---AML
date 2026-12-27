@@ -84,7 +84,7 @@ The script's call to `sent_tokenize`—and the default `word_tokenize` call—re
 Download it once using the same Python environment that runs the script:
 
 ```bash
-"/Users/tirumala/Documents/Projects - AIML/.venv/bin/python" -m nltk.downloader punkt_tab
+python -m nltk.downloader punkt_tab
 ```
 
 Alternatively, run this in that environment:
